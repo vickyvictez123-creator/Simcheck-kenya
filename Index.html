@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SimCheck Kenya</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f0f0f;color:#fff;}
+.hero{padding:2rem 1.25rem 1.5rem;text-align:center;}
+.logo-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:5px 14px;margin-bottom:1.25rem;}
+.logo-dot{width:10px;height:10px;border-radius:50%;background:#E24B4A;flex-shrink:0;}
+.logo-text{font-size:13px;font-weight:500;}
+h1{font-size:26px;font-weight:700;line-height:1.3;margin-bottom:0.75rem;}
+.subtitle{font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;max-width:320px;margin:0 auto 1.75rem;}
+.stats-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:0 1.25rem;margin-bottom:1.25rem;}
+.stat-box{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px 8px;text-align:center;}
+.stat-num{font-size:20px;font-weight:700;}
+.stat-lbl{font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;line-height:1.3;}
+.form-wrap{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:1.25rem;margin:0 1.25rem 1.25rem;}
+.form-title{font-size:16px;font-weight:600;margin-bottom:4px;}
+.form-sub{font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:1.25rem;}
+.field-label{font-size:12px;color:rgba(255,255,255,0.5);margin-bottom:5px;}
+.field-wrap{margin-bottom:12px;}
+input[type=text],input[type=tel]{width:100%;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.07);color:#fff;font-size:14px;padding:0 14px;outline:none;}
+input::placeholder{color:rgba(255,255,255,0.3);}
+input:focus{border-color:rgba(226,75,74,0.6);background:rgba(255,255,255,0.1);}
+.submit-btn{width:100%;height:48px;border-radius:10px;background:#E24B4A;border:none;color:#fff;font-size:15px;font-weight:600;cursor:pointer;margin-top:4px;}
+.submit-btn:hover{background:#c73c3b;}
+.submit-btn:active{transform:scale(0.98);}
+.privacy{font-size:11px;color:rgba(255,255,255,0.3);text-align:center;margin-top:10px;}
+.how-section{padding:1rem 1.25rem;}
+.section-head{font-size:11px;font-weight:600;color:rgba(255,255,255,0.4);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:14px;}
+.step-card{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(255,255,255,0.07);}
+.step-num{width:30px;height:30px;border-radius:50%;background:rgba(226,75,74,0.15);border:1px solid rgba(226,75,74,0.3);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#E24B4A;flex-shrink:0;}
+.step-title{font-size:14px;font-weight:600;margin-bottom:3px;}
+.step-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.5;}
+.social-proof{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;margin:0 1.25rem 1.25rem;padding:1.25rem;}
+.quote-text{font-size:13px;color:rgba(255,255,255,0.75);line-height:1.6;margin-bottom:10px;font-style:italic;}
+.quote-attr{font-size:12px;color:rgba(255,255,255,0.35);}
+.success-state{display:none;text-align:center;padding:3rem 1.25rem;}
+.success-circle{width:56px;height:56px;border-radius:50%;background:rgba(59,109,17,0.2);border:1px solid rgba(59,109,17,0.4);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;}
+.success-title{font-size:20px;font-weight:700;margin-bottom:8px;}
+.success-sub{font-size:14px;color:rgba(255,255,255,0.5);line-height:1.6;max-width:280px;margin:0 auto 1.5rem;}
+.share-btn{width:100%;max-width:260px;height:48px;border-radius:10px;border:1px solid rgba(255,255,255,0.15);background:transparent;color:#fff;font-size:14px;font-weight:500;cursor:pointer;}
+.share-btn:hover{background:rgba(255,255,255,0.07);}
+.footer{padding:2rem 1.25rem;text-align:center;font-size:12px;color:rgba(255,255,255,0.25);}
+</style>
+</head>
+<body>
+
+<div id="main-content">
+  <div class="hero">
+    <div class="logo-pill">
+      <div class="logo-dot"></div>
+      <span class="logo-text">SimCheck Kenya</span>
+    </div>
+    <h1>Is someone using your ID to register SIM cards?</h1>
+    <p class="subtitle">SimCheck lets you see every phone number registered under your National ID — and alerts you the moment a new one is added.</p>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-num">3</div>
+      <div class="stat-lbl">Kenyan telcos checked</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">KES 50</div>
+      <div class="stat-lbl">Per audit at launch</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">2 min</div>
+      <div class="stat-lbl">To get your report</div>
+    </div>
+  </div>
+
+  <div class="form-wrap">
+    <div class="form-title">Join the waitlist</div>
+    <div class="form-sub">Be first to know when SimCheck launches.</div>
+    <div class="field-wrap">
+      <div class="field-label">Full name</div>
+      <input type="text" id="field-name" placeholder="e.g. Wanjiku Kamau" />
+    </div>
+    <div class="field-wrap">
+      <div class="field-label">Phone number</div>
+      <input type="tel" id="field-phone" placeholder="07XX XXX XXX" />
+    </div>
+    <div class="field-wrap">
+      <div class="field-label">County (optional)</div>
+      <input type="text" id="field-county" placeholder="e.g. Nairobi" />
+    </div>
+    <button class="submit-btn" onclick="handleSubmit()">Get early access</button>
+    <div class="privacy">Your details are private. We will never share them.</div>
+  </div>
+
+  <div class="social-proof">
+    <div class="quote-text">"I gave an agent my ID to register a SIM but the name on it wasn't mine. How do I know how many numbers are on my ID?"</div>
+    <div class="quote-attr">— @archiemwas on X, 18 Apr 2026 · 4,989 views</div>
+  </div>
+
+  <div class="how-section">
+    <div class="section-head">How it works</div>
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-title">Enter your ID number</div>
+        <div class="step-desc">We check across Safaricom, Airtel, and Telkom for any SIM cards registered under it.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-title">Get your report instantly</div>
+        <div class="step-desc">See every number registered to your ID — names, networks, and registration dates.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-title">Flag anything suspicious</div>
+        <div class="step-desc">Don't recognise a number? We handle the dispute with the telco on your behalf.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-title">Stay protected with alerts</div>
+        <div class="step-desc">Subscribe to get an SMS or WhatsApp message the moment a new SIM is registered to your ID.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">© 2026 SimCheck Kenya · simcheck.co.ke</div>
+</div>
+
+<div class="success-state" id="success-state">
+  <div class="success-circle">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3B6D11" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+  </div>
+  <div class="success-title">You're on the list!</div>
+  <div class="success-sub">We'll reach out as soon as SimCheck launches. Tell a friend who might need this.</div>
+  <button class="share-btn">Share with a friend</button>
+</div>
+
+<script>
+function handleSubmit(){
+  var name=document.getElementById('field-name').value.trim();
+  var phone=document.getElementById('field-phone').value.trim();
+  if(!name){document.getElementById('field-name').style.borderColor='#E24B4A';return;}
+  if(!phone){document.getElementById('field-phone').style.borderColor='#E24B4A';return;}
+  document.getElementById('main-content').style.display='none';
+  document.getElementById('success-state').style.display='block';
+}
+</script>
+</body>
+  </html>
